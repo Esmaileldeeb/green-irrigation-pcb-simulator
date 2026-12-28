@@ -1,10 +1,12 @@
 <p align="center">
-  <img src="assets/simulator.webp" alt="The simulator showing live voltages on the board, with sensor boards wired to it" width="100%">
+  <a href="https://esmaileldeeb.github.io/green-irrigation-pcb-simulator/"><img src="assets/simulator.webp" alt="The simulator showing live voltages on the board, with sensor boards wired to it" width="100%"></a>
 </p>
 
 # Green Irrigation PCB simulator
 
 An interactive electrical model of the circuit board inside Green Irrigation, a handheld water analyzer that measures pH, turbidity and dissolved solids (TDS). The copper, pads and jumpers of the real board layout light up with voltages from a circuit solver running in the browser, so you can probe the board, break it and see what happens before building one.
+
+**[Open the live simulator](https://esmaileldeeb.github.io/green-irrigation-pcb-simulator/)**
 
 It is plain HTML, CSS and JavaScript, with no build step and no libraries.
 
@@ -51,7 +53,7 @@ The model covers board revision 1.1, a single-sided 68 × 140 mm PCB. This repos
 
 ## Setup
 
-Clone the repository and open `index.html` in a browser:
+To run it on your own computer, clone the repository and open `index.html` in a browser:
 
 ```bash
 git clone https://github.com/Esmaileldeeb/green-irrigation-pcb-simulator.git
